@@ -8,7 +8,7 @@ A Python project providing examples of a web server, graphical application, and 
 
 ### 2. [OSSVAULTDEV](https://github.com/ossvaultdev/OSSVAULTDEV)
 
-The organization's main project and presentation page. Built around Microsoft .NET 10, it focuses on secure data management, database design, application development, and encrypted communications.
+The organization's main project and presentation page. Built around Microsoft .NET 11, it  focuses on secure data management, database design, application development, and encrypted communications.
 
 ### 3. [GBNEWS](https://github.com/ossvaultdev/GBNEWS)
 
