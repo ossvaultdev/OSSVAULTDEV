@@ -1,10 +1,15 @@
-# DATA MANAGEMENT ENGINEERING
-# OSS VAULT DEV
+# OSSVAULTDEV
 
-## 1. DÉFINITION:
-OSS : Operating Secure System VAULT : Coffre fort  DEV : Développement
+## Projets
 
-## 2. DESCRIPTION: 
-Conçu intégralement sous Microsoft .NET 10, ce logiciel tout-en-un offre un environnement sécurisé permettant de créer et gérer des données, de concevoir des bases de données, de développer des programmes et d'établir des communications chiffrées entre utilisateurs.
+### 1. [DPRM](https://github.com/ossvaultdev/DPRM)
 
-Sa protection repose sur un système de licence unique et chiffré qui rend la solution impossible à copier. L'ensemble des paramètres étant lié à la signature cryptographique de votre licence, vous restez le seul propriétaire de votre espace : vos données et programmes demeurent strictement illisibles et inutilisables par tout autre utilisateur du logiciel.
+Projet Python proposant des exemples de serveur web, d’application graphique et de prédiction par modèle de langage. Il utilise notamment Flask, NumPy, Matplotlib, TensorFlow, SQLite, Tkinter et Jinja.
+
+### 2. [OSSVAULTDEV](https://github.com/ossvaultdev/OSSVAULTDEV)
+
+Projet principal et page de présentation de l’organisation. Conçu autour de Microsoft .NET 10, il vise la gestion sécurisée des données, la conception de bases de données, le développement de programmes et les communications chiffrées.
+
+### 3. [GBNEWS](https://github.com/ossvaultdev/GBNEWS)
+
+Suite d’applications .NET dédiée à l’acquisition et à la transformation de données, à la prévision de séries temporelles et à l’expérimentation de modèles locaux.
