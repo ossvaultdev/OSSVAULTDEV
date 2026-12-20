@@ -12,4 +12,4 @@ The organization's main project and presentation page. Built around Microsoft .N
 
 ### 3. [GBNEWS](https://github.com/ossvaultdev/GBNEWS)
 
-A suite of .NET applications for data acquisition and transformation, time-series forecasting, and local-model experimentation.
+A suite of .NET 11 applications for data acquisition and transformation, time-series forecasting, and local-model experimentation.
